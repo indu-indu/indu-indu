@@ -1,45 +1,26 @@
 # Hi 👋, I'm Indu Paladugu  
 
-🚀 Aspiring AI Engineer | Full-Stack Developer | Machine Learning & NLP Enthusiast  
+🚀 Aspiring AI Engineer | Full-Stack Developer | MERN & Machine Learning Enthusiast  
 
 ---
 
 ## 👩‍💻 About Me  
 
-I am a Computer Science undergraduate with strong interests in **AI, Machine Learning, and Full-Stack Development**.  
-I enjoy building intelligent systems as well as complete web applications that solve real-world problems end to end.
+I am a Computer Science undergraduate with a strong interest in **AI, Machine Learning, and Full-Stack Development**.  
+I enjoy building intelligent systems as well as scalable web applications that solve real-world problems.
 
 - 🌱 Learning Machine Learning, Deep Learning, NLP, and MERN stack  
-- 🧑‍💻 Full-Stack development using React, Node.js, Express, and databases  
+- 🧑‍💻 Building end-to-end Full-Stack applications  
 - 🏢 AI Intern at AIMER Society | Data Science Intern at Blackbucks  
-- 📊 Passionate about data analysis, dashboards, and scalable systems  
+- 📊 Interested in data analysis, dashboards, and backend systems  
 
 ---
 
 ## 🛠️ Tech Stack  
 
-### 💻 Languages  
-🐍 Python &nbsp;|&nbsp; 🟨 JavaScript &nbsp;|&nbsp; 💠 C &nbsp;|&nbsp; 💠 C++  
-
-### 🌐 Frontend  
-⚛️ React.js &nbsp;|&nbsp; 🧩 HTML5 &nbsp;|&nbsp; 🎨 CSS3 &nbsp;|&nbsp; 🅱️ Bootstrap  
-
-### 🔧 Backend  
-🟢 Node.js &nbsp;|&nbsp; 🚂 Express.js  
-
-### 🗄️ Databases  
-🍃 MongoDB &nbsp;|&nbsp; 🐬 MySQL &nbsp;|&nbsp; 🗃️ SQLite  
-
-### 🤖 Machine Learning / AI  
-🧠 TensorFlow &nbsp;|&nbsp; 🔬 Keras &nbsp;|&nbsp; 📊 Scikit-learn  
-📈 Pandas &nbsp;|&nbsp; 🔢 NumPy &nbsp;|&nbsp; 📉 Matplotlib  
-
-### 🧩 Concepts  
-Regression · Classification · CNN · RNN · SVM · Random Forest  
-
-### 🛠️ Tools & Platforms  
-🧪 Roboflow &nbsp;|&nbsp; 📊 Power BI &nbsp;|&nbsp; 🤖 OpenAI API  
-🌱 Git &nbsp;|&nbsp; 🖥️ VS Code  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,js,html,css,firebase,git,python,bootstrap" />
+</p>
 
 ---
 
@@ -48,20 +29,20 @@ Regression · Classification · CNN · RNN · SVM · Random Forest
 ### 🎓 College Complaint Management System  
 - Full-Stack application using React, Node.js, Express, and SQLite  
 - Complaint submission, faculty verification, and admin dashboard  
-- JWT authentication, analytics, and secure workflows  
+- JWT authentication and analytics for efficient complaint handling  
 
 ### ❤️ Heart Disease Prediction System  
-- ML models using Logistic Regression, Random Forest, and SVM  
-- Data preprocessing, feature engineering, and EDA  
-- Achieved up to 90% accuracy  
+- Built ML models using Logistic Regression, Random Forest, and SVM  
+- Performed data preprocessing, feature engineering, and EDA  
+- Achieved up to 90% accuracy using performance metrics  
 
 ### 🧠 Object Detection & VQA Systems  
 - YOLO-based object detection for images and videos  
 - Telegram chatbot and Visual Question Answering system  
-- Complete AI workflow from data to deployment  
+- Complete AI workflow from data preprocessing to evaluation  
 
 ### 📊 Data Analytics Dashboards  
-- Interactive Power BI dashboards  
+- Interactive dashboards built using Power BI  
 - Visualized trends and insights from large datasets  
 
 ---
@@ -71,12 +52,12 @@ Regression · Classification · CNN · RNN · SVM · Random Forest
 ### 🤖 AI Intern – AIMER Society  
 - Built object detection models using YOLO  
 - Developed chatbot and VQA systems  
-- Designed Power BI dashboards for insights  
+- Designed Power BI dashboards for data insights  
 
 ### 📊 Data Science & Big Data Analytics Intern – Blackbucks  
-- Analyzed large datasets using Python and SQL  
+- Worked with large datasets using Python and SQL  
 - Built dashboards and visual reports  
-- Worked on ETL workflows and statistical analysis  
+- Strengthened ETL workflows and statistical analysis skills  
 
 ---
 
@@ -90,10 +71,10 @@ CGPA: **8.6**
 
 ## 📜 Certifications  
 
-- 📘 Explore Machine Learning using Python – Infosys Springboard  
-- 📘 Introduction to Deep Learning – Infosys Springboard  
-- 📘 Introduction to NLP – Infosys Springboard  
-- 📘 Applied Generative AI – Infosys Springboard  
+- Explore Machine Learning using Python – Infosys Springboard  
+- Introduction to Deep Learning – Infosys Springboard  
+- Introduction to NLP – Infosys Springboard  
+- Applied Generative AI – Infosys Springboard  
 
 ---
 
